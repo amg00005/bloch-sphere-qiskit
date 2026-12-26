@@ -10,7 +10,7 @@
 <div class="g"><button data-g="H" style="background:#7b3fe4">H</button><button data-g="X" style="background:#c23f1b">X</button><button data-g="Y" style="background:#0b7a71">Y</button><button data-g="Z" style="background:#1f6fc4">Z</button></div>
 <div class="f"><button id="un">Deshacer</button><button id="me">Medir</button><button id="al">Estado al azar</button><button id="re">Volver a |0⟩</button></div>
 <dl><dt>Secuencia</dt><dd id="sq"></dd><dt>Ángulos</dt><dd id="an"></dd><dt>Si mides ahora</dt><dd id="pr"></dd></dl><p id="m" aria-live="polite"></p>
-<p><a href="https://github.com/amg00005/bloch-sphere-qiskit">Ver el notebook con Qiskit</a>. Proyecto de Computación Cuántica de Amaia Martín Grande.</p></div><canvas id="c" aria-label="Esfera de Bloch"></canvas>
+<p><a href="en.html" lang="en">English</a> · <a href="https://github.com/amg00005/bloch-sphere-qiskit">Ver el notebook con Qiskit</a>. Proyecto de Computación Cuántica de Amaia Martín Grande.</p></div><canvas id="c" aria-label="Esfera de Bloch"></canvas>
 <script>
 const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d"),q=Math.SQRT1_2,E={H:[q,0,q],X:[1,0,0],Y:[0,1,0],Z:[0,0,1]},K={H:"#7b3fe4",X:"#c23f1b",Y:"#0b7a71",Z:"#1f6fc4"},quieto=matchMedia("(prefers-reduced-motion:reduce)").matches;
 let r=[0,0,1],arcos=[],sec=[],medido=false,az=.62,el=.38,an=null;

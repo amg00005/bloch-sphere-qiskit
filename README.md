@@ -1,3 +1,5 @@
+[English](README.en.md) · **Español**
+
 <p align="center"><img src="assets/cabecera.svg" alt="Un vector gira por la esfera de Bloch" width="100%"></p>
 
 # Un qubit en la esfera de Bloch
