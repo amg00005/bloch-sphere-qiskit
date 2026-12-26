@@ -10,7 +10,7 @@ Create any single-qubit state, apply H, X, Y and Z gates to it, and watch where 
 
 **[Open the live demo](https://amg00005.github.io/bloch-sphere-qiskit/en.html)**
 
-[![Demo preview](assets/demo.png)](https://amg00005.github.io/bloch-sphere-qiskit/en.html)
+[![Demo preview](assets/demo.en.png)](https://amg00005.github.io/bloch-sphere-qiskit/en.html)
 
 ## What the notebook shows
 
@@ -19,13 +19,13 @@ Create any single-qubit state, apply H, X, Y and Z gates to it, and watch where 
 - Measuring halfway breaks the state, and there is no way back.
 - The global phase does not show on the sphere. The relative phase does.
 
-It also includes an app with controls to try states and sequences. The notebook is in Spanish.
+It also includes an app with controls to try states and sequences. The explanations are in English; code names and printed output are in Spanish.
 
 ## How to run it
 
 ```bash
 pip install qiskit qiskit-aer ipywidgets pylatexenc matplotlib jupyter
-jupyter notebook bloch_secuencias.ipynb
+jupyter notebook bloch_sequences.en.ipynb
 ```
 
 Built with Qiskit 2.6.
